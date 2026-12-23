@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abaya & Loom — Luxury Modest Fashion</title>
+<meta name="description" content="Luxury abayas and modest fashion, crafted with care.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#b8975a;--dark:#1a1614;--cream:#f7f2ea;--sand:#e9dfce;--text:#3a322c}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',sans-serif;color:var(--text);background:var(--cream);line-height:1.7;font-weight:300}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;color:var(--dark)}
+a{text-decoration:none;color:inherit}
+.container{max-width:1150px;margin:0 auto;padding:0 24px}
+
+/* Header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(247,242,234,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--sand)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:76px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:28px;letter-spacing:2px;color:var(--dark)}
+.logo span{color:var(--gold)}
+nav ul{display:flex;gap:34px;list-style:none;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+nav a:hover{color:var(--gold)}
+.menu-btn{display:none;background:none;border:0;font-size:26px;cursor:pointer;color:var(--dark)}
+
+/* Hero */
+.hero{min-height:100vh;display:flex;align-items:center;text-align:center;background:linear-gradient(rgba(26,22,20,.62),rgba(26,22,20,.62)),url('https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=1800&q=80') center/cover}
+.hero h1{color:#fff;font-size:clamp(42px,7vw,82px);line-height:1.1;margin-bottom:18px}
+.hero p{color:#eadfc9;font-size:15px;letter-spacing:3px;text-transform:uppercase;margin-bottom:36px}
+.btn{display:inline-block;padding:15px 38px;background:var(--gold);color:#fff;font-size:12px;letter-spacing:3px;text-transform:uppercase;border:0;cursor:pointer;transition:.3s;font-family:inherit}
+.btn:hover{background:var(--dark)}
+
+/* Sections */
+section{padding:100px 0}
+.title{text-align:center;margin-bottom:56px}
+.title small{color:var(--gold);letter-spacing:4px;font-size:11px;text-transform:uppercase}
+.title h2{font-size:clamp(34px,5vw,50px);margin-top:8px}
+.line{width:60px;height:1px;background:var(--gold);margin:18px auto 0}
+
+/* Products */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+.card{background:#fff;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.08)}
+.card img{width:100%;height:370px;object-fit:cover;display:block}
+.card .info{padding:22px;text-align:center}
+.card h3{font-size:24px}
+.price{color:var(--gold);font-weight:500;margin:6px 0 16px}
+.card .btn{padding:11px 26px;font-size:11px}
+
+/* About */
+.about{background:var(--sand)}
+.about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about img{width:100%;height:480px;object-fit:cover}
+.about p{margin-bottom:16px}
+
+/* Features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;text-align:center}
+.feature h3{font-size:22px;margin-bottom:8px}
+.feature .icon{font-size:30px;color:var(--gold);margin-bottom:10px}
+
+/* Order */
+.order{background:var(--dark)}
+.order .title h2{color:#fff}
+.form{max-width:720px;margin:0 auto;background:var(--cream);padding:44px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:16px 0 6px;color:var(--dark)}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #d6c9b3;background:#fff;font-family:inherit;font-size:14px;color:var(--text)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+.form .btn{width:100%;margin-top:26px;padding:17px}
+#msg{margin-top:16px;text-align:center;font-size:14px}
+.hidden{display:none}
+
+/* Footer */
+footer{background:#0f0c0b;color:#b9ad9a;text-align:center;padding:50px 0;font-size:13px}
+footer .logo{color:#fff;margin-bottom:12px;display:block}
+footer a{color:var(--gold)}
+
+.wa{position:fixed;right:20px;bottom:20px;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:60}
+
+@media(max-width:800px){
+.menu-btn{display:block}
+nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);flex-direction:column;padding:24px;gap:20px;border-bottom:1px solid var(--sand)}
+nav ul.open{display:flex}
+.about-wrap{grid-template-columns:1fr}
+.row{grid-template-columns:1fr;gap:0}
+.form{padding:26px}
+section{padding:70px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<a href="#home" class="logo">Abaya <span>&</span> Loom</a>
+<button class="menu-btn" onclick="document.querySelector('nav ul').classList.toggle('open')">&#9776;</button>
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#collection">Collection</a></li>
+<li><a href="#about">Our Story</a></li>
+<li><a href="#order">Order</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="container">
+<p>Luxury Modest Fashion</p>
+<h1>Grace, Woven<br>Into Every Thread</h1>
+<a href="#order" class="btn">Order Now</a>
+</div>
+</section>
+
+<section id="collection">
+<div class="container">
+<div class="title"><small>The Collection</small><h2>Our Signature Pieces</h2><div class="line"></div></div>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=700&q=80" alt="Black Nida Abaya">
+<div class="info"><h3>Noor Black Abaya</h3><p class="price">৳ 4,500</p><a href="#order" class="btn" onclick="pick('Noor Black Abaya')">Order</a></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=700&q=80" alt="Embroidered Abaya">
+<div class="info"><h3>Zari Embroidered Abaya</h3><p class="price">৳ 6,800</p><a href="#order" class="btn" onclick="pick('Zari Embroidered Abaya')">Order</a></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1590735213920-68192a487bc2?auto=format&fit=crop&w=700&q=80" alt="Open Front Abaya">
+<div class="info"><h3>Safa Open Front Abaya</h3><p class="price">৳ 5,200</p><a href="#order" class="btn" onclick="pick('Safa Open Front Abaya')">Order</a></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601924638867-3ec0d5c3f9d1?auto=format&fit=crop&w=700&q=80" alt="Silk Hijab">
+<div class="info"><h3>Silk Hijab Set</h3><p class="price">৳ 1,800</p><a href="#order" class="btn" onclick="pick('Silk Hijab Set')">Order</a></div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container about-wrap">
+<img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=80" alt="Our story">
+<div>
+<div class="title" style="text-align:left;margin-bottom:24px"><small>Our Story</small><h2>Modesty, Made Beautiful</h2></div>
+<p>Abaya & Loom was born from a simple belief: modest fashion should feel as luxurious as it looks.</p>
+<p>Every piece is made from premium fabrics, cut with care, and finished by hand, so you can dress with confidence and grace every day.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container features">
+<div class="feature"><div class="icon">&#10022;</div><h3>Premium Fabric</h3><p>Soft, breathable and long lasting.</p></div>
+<div class="feature"><div class="icon">&#10022;</div><h3>Elegant Finish</h3><p>Detailed stitching and refined cuts.</p></div>
+<div class="feature"><div class="icon">&#10022;</div><h3>Fast Delivery</h3><p>All over Bangladesh and worldwide.</p></div>
+<div class="feature"><div class="icon">&#10022;</div><h3>Easy Support</h3><p>We are always one message away.</p></div>
+</div>
+</section>
+
+<section class="order" id="order">
+<div class="container">
+<div class="title"><small style="color:var(--gold)">Place Your Order</small><h2>Order Your Piece</h2><div class="line"></div></div>
+
+<form class="form" id="orderForm">
+<input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+<input type="hidden" name="subject" value="New Order — Abaya & Loom">
+<input type="hidden" name="from_name" value="Abaya & Loom Website">
+<input type="checkbox" name="botcheck" class="hidden" style="display:none">
+
+<div class="row">
+<div><label>Full Name</label><input type="text" name="name" required></div>
+<div><label>Phone / WhatsApp</label><input type="tel" name="phone" required></div>
+</div>
+
+<label>Email (optional)</label>
+<input type="email" name="email">
+
+<label>Product</label>
+<select name="product" id="product" required>
+<option value="">Select a product</option>
+<option>Noor Black Abaya</option>
+<option>Zari Embroidered Abaya</option>
+<option>Safa Open Front Abaya</option>
+<option>Silk Hijab Set</option>
+</select>
+
+<div class="row">
+<div><label>Size</label>
+<select name="size" required>
+<option value="">Select size</option>
+<option>50</option><option>52</option><option>54</option><option>56</option><option>58</option><option>Custom</option>
+</select></div>
+<div><label>Quantity</label><input type="number" name="quantity" value="1" min="1" required></div>
+</div>
+
+<label>Full Delivery Address</label>
+<textarea name="address" rows="3" required></textarea>
+
+<label>Notes (optional)</label>
+<textarea name="notes" rows="2"></textarea>
+
+<button type="submit" class="btn">Place Order</button>
+<p id="msg"></p>
+</form>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<span class="logo">Abaya <span style="color:var(--gold)">&</span> Loom</span>
+<p>Luxury Modest Fashion</p>
+<p style="margin-top:10px">WhatsApp: <a href="https://wa.me/8801XXXXXXXXX">+880 1XXX XXXXXX</a></p>
+<p style="margin-top:20px;font-size:12px">&copy; 2026 Abaya & Loom. All rights reserved.</p>
+</div>
+</footer>
+
+<a class="wa" href="https://wa.me/8801XXXXXXXXX" target="_blank" aria-label="WhatsApp">&#9742;</a>
+
+<script>
+function pick(name){document.getElementById('product').value=name}
+
+document.getElementById('orderForm').addEventListener('submit',async function(e){
+ e.preventDefault();
+ const msg=document.getElementById('msg');
+ const btn=this.querySelector('button');
+ btn.disabled=true;btn.textContent='Sending...';
+ try{
+  const res=await fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(this)});
+  const data=await res.json();
+  if(data.success){
+   msg.style.color='green';
+   msg.textContent='Thank you! Your order has been received. We will contact you soon.';
+   this.reset();
+  }else{throw new Error()}
+ }catch(err){
+  msg.style.color='crimson';
+  msg.textContent='Something went wrong. Please try again or message us on WhatsApp.';
+ }
+ btn.disabled=false;btn.textContent='Place Order';
+});
+</script>
+</body>
+</html>
