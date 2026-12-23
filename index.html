@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abaya&amp;Loom — Luxury Abaya &amp; Borka in Bangladesh</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&family=Noto+Sans+Bengali&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#fbf6ea;--cream:#f3ead6;--gold:#b8933f;--deep:#6f551c;--ink:#2b2314;--gloss:linear-gradient(120deg,#8c6a24,#e8cf8a 45%,#a8822f)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:300 16px/1.7 Jost,'Noto Sans Bengali',sans-serif;color:var(--ink);background:radial-gradient(at 80% 0,#fff,var(--ivory) 45%,var(--cream));min-height:100vh}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.logo{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.15}
+h2{font-size:38px;margin-bottom:22px}
+.bar{background:var(--gloss);text-align:center;font-size:13px;padding:6px}
+header{position:sticky;top:0;z-index:4;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:14px 5%;background:#fbf6eacc;backdrop-filter:blur(14px);border-bottom:1px solid #b8933f44}
+.logo{font-size:30px;color:var(--deep)}
+nav{display:flex;gap:20px;overflow-x:auto;white-space:nowrap;max-width:100%}
+nav a:hover{color:var(--gold)}
+main{animation:in .6s ease}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+section{padding:60px 5%}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;min-height:75vh}
+.hero h1{font-size:clamp(42px,6.5vw,86px)}
+.hero p{max-width:44ch;margin:18px 0}
+.btn{position:relative;overflow:hidden;display:inline-block;border:0;cursor:pointer;font:500 15px Jost,sans-serif;color:var(--ink);background:var(--gloss);padding:13px 30px;border-radius:40px;box-shadow:0 8px 24px #b8933f55;transition:transform .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn:after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:#fff8;transform:skewX(-20deg);transition:left .6s}
+.btn:hover:after{left:130%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:26px}
+.card,.glass{background:linear-gradient(160deg,#fffc,#fff6);border:1px solid #fff;border-radius:22px;box-shadow:0 16px 40px #6f551c1c}
+.card{padding:12px 12px 20px;text-align:center;transition:transform .4s,box-shadow .4s}
+.card:hover{transform:translateY(-8px);box-shadow:0 26px 50px #6f551c33}
+.glass{padding:28px}
+.art{aspect-ratio:3/4;border-radius:200px 200px 16px 16px;background:linear-gradient(#fff,#e9d9b2);overflow:hidden;display:flex;justify-content:center;align-items:flex-end}
+.art svg{height:88%;filter:drop-shadow(0 10px 12px #0003)}
+.art img{width:100%;height:100%;object-fit:cover}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+input,textarea,select{width:100%;font:inherit;padding:12px 16px;margin:6px 0 14px;border:1px solid #b8933f66;border-radius:14px;background:#fffc}
+.row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #b8933f33}
+.link{background:none;border:0;color:var(--deep);cursor:pointer;text-decoration:underline}
+footer{text-align:center;padding:40px 5%;border-top:1px solid #b8933f55}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#bg3d{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.grid.duo{grid-template-columns:1fr 1fr;max-width:1000px;margin:auto}
+.duo .card h3{font-size:clamp(17px,2.6vw,28px)}
+.hero h1{text-shadow:0 2px 20px #fff}
+@media(max-width:600px){section{padding:40px 4%}.grid.duo{gap:12px}.duo .card{padding:7px 7px 14px}}
+nav{gap:10px;padding:6px 2px}
+nav a{position:relative;overflow:hidden;flex:none;padding:7px 18px;border-radius:30px;background:linear-gradient(160deg,#ffffffd0,#ffffff40);border:1px solid #b8933f66;backdrop-filter:blur(10px);box-shadow:inset 0 1px 0 #fff,0 4px 14px #6f551c22;transition:transform .35s,box-shadow .35s,background .35s}
+nav a:before{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(90deg,transparent,#fff,transparent);transform:skewX(-20deg);transition:left .6s}
+nav a:hover,nav a:focus-visible,nav a.on{color:var(--ink);transform:translateY(-3px);background:linear-gradient(120deg,#f4e3ae,#dfc277);box-shadow:inset 0 1px 0 #fff,0 9px 20px #b8933f55}
+nav a:hover:before{left:130%}
+nav a:active{transform:scale(.95)}
+body{font-size:18px}
+.grid.duo{max-width:1400px;gap:34px}
+section{padding:80px 4%}
+.hero{min-height:92vh}
+h2{font-size:clamp(34px,4.5vw,52px)}
+.connect{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:18px 0}
+.float{position:fixed;right:14px;bottom:14px;z-index:6;padding:12px 20px}
+footer{padding-bottom:100px}
+@media(max-width:600px){body{font-size:16px}section{padding:52px 3%}.grid.duo{gap:10px}}
+.bar,footer{background:#0d0b08;color:#f1dc9e}
+footer{border-top:3px solid var(--gold)}
+.btn{background:#0d0b08;color:#f1dc9e;border:1px solid var(--gold)}
+h1,h2,.logo{color:#0d0b08}
+</style>
+</head>
+<body>
+<canvas id="bg3d" aria-hidden="true"></canvas>
+<div class="bar">Free delivery over ৳15,000. bKash and Cash on Delivery.</div>
+<header>
+<a class="logo" href="#/">Abaya&amp;Loom</a>
+<nav><a href="#/">Home</a><a href="#/shop">Shop</a><a href="#/abaya">Abayas</a><a href="#/borka">Borkas</a><a href="#/about">About</a><a href="#/size">Size Guide</a><a href="#/contact">Contact</a><a href="#/bag">Bag (<b id="count">0</b>)</a></nav>
+</header>
+<main id="app"></main>
+<footer><h3>Abaya&amp;Loom</h3><p>Support in বাংলা and English, 10am – 10pm.</p><div class="connect" id="connect"></div><p>Payment: bKash and Cash on Delivery</p></footer>
+<a class="btn float" id="wafloat" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+// ===== Nijer tottho ekhane =====
+const PHONE="0188341270", BKASH="0188384270", EMAIL="xrananada@gmail.com";
+const P=[ // img:"images/a.jpg" dile chobi dekhabe
+{id:1,name:"Noir Signature Abaya",type:"abaya",price:4500,color:"#1d1a1c",img:""},
+{id:2,name:"Champagne Open Abaya",type:"abaya",price:5200,color:"#a98d5d",img:""},
+{id:3,name:"Emerald Evening Abaya",type:"abaya",price:5800,color:"#1f4a3c",img:""},
+{id:4,name:"Everyday Borka",type:"borka",price:2500,color:"#3a3540",img:""},
+{id:5,name:"Maroon Embroidered Borka",type:"borka",price:3900,color:"#5e1f2d",img:""},
+{id:6,name:"Navy Pleated Borka",type:"borka",price:3200,color:"#1f2b4d",img:""},
+{id:7,name:"Ivory Pearl Abaya",type:"abaya",price:6200,color:"#8d8069",img:""},
+{id:8,name:"Royal Plum Abaya",type:"abaya",price:5500,color:"#4a1f3d",img:""},
+{id:9,name:"Mocha Kimono Abaya",type:"abaya",price:4800,color:"#6b4a36",img:""},
+{id:10,name:"Teal Flow Abaya",type:"abaya",price:5100,color:"#1d5257",img:""},
+{id:11,name:"Olive Daily Borka",type:"borka",price:2700,color:"#4d5232",img:""},
+{id:12,name:"Ash Grey Borka",type:"borka",price:2900,color:"#55555a",img:""},
+{id:13,name:"Black Lace Borka",type:"borka",price:4100,color:"#161316",img:""},
+{id:14,name:"Rose Brown Borka",type:"borka",price:3400,color:"#7a4650",img:""}];
+
+const $=s=>document.querySelector(s), tk=n=>"৳"+n.toLocaleString("en-IN");
+let bag=[]; try{bag=JSON.parse(localStorage.getItem("bag2"))||[]}catch(e){}
+const art=p=>`<div class="art">${p.img?`<img src="${p.img}" alt="${p.name}">`:`<svg viewBox="0 0 100 180"><circle cx="50" cy="20" r="17" fill="${p.color}"/><ellipse cx="50" cy="22" rx="8" ry="11" fill="#e8c9a8"/><path d="M36 30Q50 42 64 30L80 72 90 112 76 116 69 86 82 180H18L31 86 24 116 10 112 20 72Z" fill="${p.color}"/><path d="M50 40V180" stroke="#d9bb6c" stroke-width="2"/></svg>`}</div>`;
+const card=p=>`<a class="card" href="#/p/${p.id}">${art(p)}<h3>${p.name}</h3><p>${tk(p.price)}</p></a>`;
+const grid=(t,l)=>`<section><h2>${t}</h2><div class="grid duo">${l.map(card).join("")}</div></section>`;
+const wa=t=>`https://wa.me/88${PHONE}?text=${encodeURIComponent(t)}`;
+
+const V={
+"":()=>`<section class="hero"><div><h1>Grace, woven in gold</h1><p>Premium abayas and borkas designed for the modern Bangladeshi woman.</p><a class="btn" href="#/shop">Shop the collection</a></div>${art(P[1])}</section>`+grid("Our collection",P)+`<section class="grid"><div class="glass"><h3>Delivery across Bangladesh</h3><p>Free on orders over ৳15,000.</p></div><div class="glass"><h3>Pay your way</h3><p>bKash or Cash on Delivery.</p></div><div class="glass"><h3>Need help with size?</h3><p><a href="#/contact">Message us</a> before you order.</p></div></section>`,
+shop:()=>grid("All pieces",P),
+abaya:()=>grid("Abayas",P.filter(p=>p.type=="abaya")),
+borka:()=>grid("Borkas",P.filter(p=>p.type=="borka")),
+p:id=>{const p=P.find(x=>x.id==id)||P[0];return `<section class="two">${art(p)}<div class="glass"><h2>${p.name}</h2><h3>${tk(p.price)}</h3><label>Length (inch)<select id="size"><option>50</option><option>52</option><option>54</option><option>56</option></select></label><button class="btn" data-add="${p.id}">Add to bag</button><p><a href="${wa("আমি "+p.name+" সম্পর্কে জানতে চাই।")}">Ask on WhatsApp</a></p></div></section>`+grid("You may also like",P.filter(x=>x.type==p.type&&x.id!=p.id))},
+about:()=>`<section><div class="glass"><h2>Our story</h2><p>Abaya&amp;Loom makes modest fashion that feels elegant every day. প্রতিদিনের শালীন পোশাকে আভিজাত্য আনাই আমাদের লক্ষ্য।</p></div></section>`,
+size:()=>`<section><div class="glass"><h2>Size guide</h2><div class="row"><span>Height 5'0"–5'2"</span><b>50</b></div><div class="row"><span>5'3"–5'4"</span><b>52</b></div><div class="row"><span>5'5"–5'6"</span><b>54</b></div><div class="row"><span>5'7"+</span><b>56</b></div></div></section>`,
+contact:()=>`<section class="two"><div class="glass"><h2>Contact us</h2><p>WhatsApp: <a href="${wa("আসসালামু আলাইকুম")}">${PHONE}</a></p><p>Email: <a href="mailto:${EMAIL}">${EMAIL}</a></p></div><form class="glass" id="msg"><input name="n" placeholder="আপনার নাম" required><input name="t" type="tel" placeholder="মোবাইল নম্বর" required><textarea name="m" rows="4" placeholder="আপনার বার্তা" required></textarea><button class="btn">Send message</button></form></section>`,
+bag:()=>{if(!bag.length)return `<section><h2>Your bag is empty</h2><a class="btn" href="#/shop">Shop all</a></section>`;
+const total=bag.reduce((s,i)=>s+(P.find(p=>p.id==i.id)?.price||0),0);
+return `<section class="two"><div class="glass"><h2>Your bag</h2>${bag.map((i,n)=>{const p=P.find(x=>x.id==i.id);return `<div class="row"><span>${p.name}, size ${i.size}<br>${tk(p.price)}</span><button class="link" data-del="${n}">Remove</button></div>`}).join("")}<h3>Total ${tk(total)}</h3><p>ডেলিভারি চার্জ ফোনে নিশ্চিত করা হবে।</p></div>
+<form class="glass" id="order" data-total="${total}"><h2>Checkout</h2><input name="n" placeholder="আপনার নাম" required><input name="t" type="tel" placeholder="মোবাইল নম্বর (১১ ডিজিট)" pattern="01[0-9]{9}" required><input name="d" placeholder="জেলা" required><input name="th" placeholder="থানা / উপজেলা" required><textarea name="a" placeholder="বাড়ি, রোড, এলাকা" required></textarea><select name="pay"><option>Cash on Delivery</option><option>bKash</option></select><p>bKash (Send Money): <b>${BKASH}</b></p><input name="trx" placeholder="bKash TrxID (bKash-এ পেমেন্ট করলে)"><button class="btn">অর্ডার কনফার্ম করুন</button></form></section>`}
+};
+
+function save(){$("#count").textContent=bag.length;try{localStorage.setItem("bag2",JSON.stringify(bag))}catch(e){}}
+function render(){const [k,id]=location.hash.slice(2).split("/");const a=$("#app");a.innerHTML=(V[k]||V[""])(id);a.style.animation="none";a.offsetHeight;a.style.animation="";scrollTo({top:0,behavior:"instant"})}
+document.addEventListener("click",e=>{const d=e.target.dataset;
+if(d.add){bag.push({id:+d.add,size:$("#size").value});save();location.hash="#/bag"}
+if(d.del){bag.splice(+d.del,1);save();render()}});
+document.addEventListener("submit",async e=>{e.preventDefault();const f=e.target,v=Object.fromEntries(new FormData(f)),order=f.id=="order";
+if(order&&v.pay=="bKash"&&!v.trx.trim()){alert("অনুগ্রহ করে bKash TrxID দিন।");return}
+const data=order?{_subject:"New order - Abaya&Loom",Items:bag.map(i=>`${P.find(p=>p.id==i.id).name} (size ${i.size})`).join(", "),Total:f.dataset.total+" Tk",Name:v.n,Mobile:v.t,District:v.d,Thana:v.th,Address:v.a,Payment:v.pay,TrxID:v.trx}:{_subject:"Website message",Name:v.n,Mobile:v.t,Message:v.m};
+const btn=f.querySelector("button"),label=btn.textContent;btn.disabled=true;btn.textContent="পাঠানো হচ্ছে…";
+try{const r=await fetch("https://formsubmit.co/ajax/"+EMAIL,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});
+const j=await r.json();if(!r.ok||String(j.success)!="true")throw 0;
+if(order){bag=[];save()}
+f.innerHTML=`<h2>ধন্যবাদ!</h2><p>${order?"আপনার অর্ডারটি পাঠানো হয়েছে। আমরা ফোনে নিশ্চিত করব।":"আপনার বার্তাটি পাঠানো হয়েছে।"}</p>`}
+catch(x){btn.disabled=false;btn.textContent=label;alert("পাঠানো যায়নি। আবার চেষ্টা করুন অথবা ইমেইল করুন: "+EMAIL)}});
+addEventListener("hashchange",render);
+bag=bag.filter(i=>P.some(p=>p.id==i.id));save();render();
+
+// 3D golden silk background (home page only)
+const C=$("#bg3d"),X=C.getContext("2d");
+let W,H,mx=0;
+function size(){const r=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;C.width=W*r;C.height=H*r;X.setTransform(r,0,0,r,0,0)}
+function pt(i,j,t){const x=(i-20)*70,z=260+j*55,y=190+Math.sin(i*.35+t)*45+Math.cos(j*.5+t*.8)*55,s=420/z;
+return [W/2+(x+mx*z*.15)*s,H*.42+y*s,s]}
+function draw(ms){
+C.style.display=location.hash.length>2?"none":"block";
+if(C.style.display=="block"){const t=ms/1400;X.clearRect(0,0,W,H);
+for(let j=22;j>=0;j--){X.beginPath();for(let i=0;i<=40;i++){const [a,b]=pt(i,j,t);i?X.lineTo(a,b):X.moveTo(a,b)}
+X.strokeStyle=`rgba(184,147,63,${.6-j*.022})`;X.lineWidth=1.2;X.stroke()}
+for(let k=0;k<45;k++){const x=(k*137+Math.sin(t*.3+k)*40)%W,y=H-((k*89+t*18)%H);X.beginPath();X.arc(x,y,1+k%3,0,7);X.fillStyle="rgba(201,166,80,.5)";X.fill()}}
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)requestAnimationFrame(draw)}
+addEventListener("resize",size);
+addEventListener("pointermove",e=>mx=e.clientX/W-.5);
+addEventListener("hashchange",()=>{if(matchMedia("(prefers-reduced-motion:reduce)").matches)draw(0)});
+size();requestAnimationFrame(draw);
+
+const mark=()=>document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")===(location.hash||"#/")));
+addEventListener("hashchange",mark);mark();
+
+$("#connect").innerHTML=`<a class="btn" href="${wa("আসসালামু আলাইকুম")}">WhatsApp</a><a class="btn" href="tel:${PHONE}">Call ${PHONE}</a><a class="btn" href="mailto:${EMAIL}">${EMAIL}</a>`;
+$("#wafloat").href=wa("আসসালামু আলাইকুম");
+</script>
+</body>
+</html>
