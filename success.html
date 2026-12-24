@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order Received | Abaya&amp;Loom</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Hind+Siliguri:wght@300;500&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.tick{width:96px;height:96px;margin:0 auto 24px;border-radius:50%;display:grid;place-items:center;font-size:44px;color:#0b0908;background:linear-gradient(120deg,#c9a45c,#f0dca4);animation:pop 1s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes pop{from{transform:scale(0)}}
+</style>
+</head>
+<body>
+<main class="hero" style="text-align:center">
+  <div style="width:min(560px,92%);margin:auto">
+    <div class="glass">
+      <div class="tick">✓</div>
+      <p class="tag">Abaya&amp;Loom</p>
+      <h2 style="font-size:40px;margin:10px 0">ধন্যবাদ!</h2>
+      <p>আপনার অর্ডারের অনুরোধ আমরা পেয়েছি। চূড়ান্ত দাম ও ডেলিভারি নিশ্চিত করতে আমরা আপনার সাথে যোগাযোগ করব।</p>
+      <p id="summary" style="margin-top:18px;white-space:pre-line;color:#f0dca4"></p>
+      <p style="margin-top:14px"><a class="btn fill" href="index.html">Back to Home</a><a class="btn" href="https://wa.me/8801883841270">WhatsApp</a></p>
+    </div>
+  </div>
+</main>
+<script>
+try {
+  const o = JSON.parse(sessionStorage.getItem("order"));
+  if (o) document.getElementById("summary").textContent =
+    `${o.product}\nসাইজ: ${o.size} · পরিমাণ: ${o.quantity}\nপেমেন্ট: ${o.payment}`;
+} catch (e) {}
+</script>
+</body>
+</html>

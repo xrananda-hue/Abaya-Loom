@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abaya&amp;Loom | Premium Borka &amp; Abaya</title>
+<meta name="description" content="Abaya&amp;Loom: premium borka, abaya and hijab in Bangladesh.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Hind+Siliguri:wght@300;500&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">Abaya<b>&amp;</b>Loom</a>
+  <nav><a href="#collection">Collection</a><a href="#why">Guide</a><a href="#contact">Contact</a><a href="order.html">Order</a></nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="tag">Premium Modest Wear · Bangladesh</p>
+      <h1>Elegance in<br><em>every fold</em></h1>
+      <p>মার্জিত ডিজাইনের বোরকা, আবায়া ও হিজাব। আপনার পছন্দেরটি বেছে নিয়ে সহজেই অর্ডার করুন।</p>
+      <p><a class="btn fill" href="order.html">Order Now</a><a class="btn" href="#collection">View Collection</a></p>
+    </div>
+    <div class="arch"><img src="hero.jpg" alt="Abaya&amp;Loom borka" onerror="this.remove()"></div>
+  </div>
+</section>
+
+<section class="block" id="collection">
+  <div class="wrap">
+    <div class="head reveal"><p class="tag">Our Collection</p><h2>Signature Pieces</h2></div>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="block dk" id="why">
+  <div class="wrap">
+    <div class="head reveal"><p class="tag">Simple &amp; Clear</p><h2>অর্ডার করবেন যেভাবে</h2></div>
+    <div class="trio">
+      <div class="glass reveal"><h3>১. পছন্দ করুন</h3><p>কালেকশন থেকে প্রোডাক্ট বেছে নিন।</p></div>
+      <div class="glass reveal"><h3>২. অর্ডার দিন</h3><p>সাইজ ও ঠিকানা দিয়ে ফর্ম পূরণ করুন।</p></div>
+      <div class="glass reveal"><h3>৩. কনফার্ম করুন</h3><p>আমরা যোগাযোগ করে দাম ও ডেলিভারি চার্জ নিশ্চিত করব।</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <p class="logo">Abaya<b>&amp;</b>Loom</p>
+  <p>WhatsApp: <a href="https://wa.me/8801883841270">01883841270</a></p>
+  <p>Email: <a href="mailto:xrananda@gmail.com">xrananda@gmail.com</a></p>
+  <p>© 2026 Abaya&amp;Loom</p>
+</footer>
+<a class="wa" href="https://wa.me/8801883841270">WhatsApp</a>
+
+<script src="products.js"></script>
+<script>
+const grid = document.getElementById("grid"), filters = document.getElementById("filters");
+function draw(cat) {
+  grid.innerHTML = PRODUCTS.filter(p => cat === "All" || p.cat === cat).map(p => `
+    <article class="card reveal">
+      <div class="pic"><img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.remove()"></div>
+      <div class="info"><h3>${p.name}</h3><p class="price">${priceText(p)}</p>
+      <a class="btn dark" href="order.html?p=${encodeURIComponent(p.name)}">Order Now</a></div>
+    </article>`).join("");
+  watch();
+}
+["All", ...new Set(PRODUCTS.map(p => p.cat))].forEach((c, i) => {
+  const b = document.createElement("button");
+  b.textContent = c; if (!i) b.className = "on";
+  b.onclick = () => { filters.querySelectorAll("button").forEach(x => x.className = ""); b.className = "on"; draw(c); };
+  filters.appendChild(b);
+});
+draw("All");
+</script>
+</body>
+</html>
