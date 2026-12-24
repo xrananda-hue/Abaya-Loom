@@ -17,7 +17,6 @@ nav a:hover{color:var(--gold2)}
 @keyframes shine{to{background-position:200%}}
 .tag{font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold)}
 .arch{position:relative;width:min(380px,100%);margin:0 auto;aspect-ratio:3/4;border-radius:220px 220px 24px 24px;overflow:hidden;border:1px solid rgba(240,220,164,.5);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 60px rgba(201,164,92,.18);animation:float 9s ease-in-out infinite}
-.arch::before{content:"A&L";position:absolute;inset:0;display:grid;place-items:center;font:400 60px "Cormorant Garamond",serif;color:rgba(201,164,92,.45)}
 .arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 @keyframes float{50%{transform:translateY(-14px)}}
 .btn{display:inline-block;margin:8px 8px 0 0;padding:15px 32px;border-radius:40px;border:1px solid var(--gold);font:500 11px 'Montserrat','Hind Siliguri',sans-serif;letter-spacing:3px;text-transform:uppercase;cursor:pointer;background:transparent;color:var(--gold);transition:.45s}
@@ -73,3 +72,55 @@ nav{gap:16px;font-size:10px}
 section.block{padding:70px 0}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* 3D emblem inside the arch */
+.arch{background:radial-gradient(circle at 50% 45%,#35270f,#0b0908 68%)}
+.arch::after{content:"";position:absolute;z-index:2;inset:10px;border:1px solid rgba(240,220,164,.25);border-radius:210px 210px 16px 16px;pointer-events:none}
+.emblem{position:absolute;inset:0;perspective:800px}
+.ring{position:absolute;left:50%;top:45%;width:76%;aspect-ratio:1;margin:-38% 0 0 -38%;border-radius:50%;border:1.5px solid rgba(201,164,92,.75);box-shadow:0 0 18px rgba(201,164,92,.35),inset 0 0 18px rgba(201,164,92,.2);animation:spin1 11s linear infinite}
+.ring::after{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;border-radius:50%;background:#fff3cf;box-shadow:0 0 14px 4px #c9a45c}
+.r2{animation:spin2 15s linear infinite}
+.r3{width:92%;margin:-46% 0 0 -46%;border-color:rgba(240,220,164,.35);animation:spin3 22s linear infinite}
+@keyframes spin1{from{transform:rotateX(70deg) rotateZ(0)}to{transform:rotateX(70deg) rotateZ(360deg)}}
+@keyframes spin2{from{transform:rotateY(65deg) rotateZ(360deg)}to{transform:rotateY(65deg) rotateZ(0)}}
+@keyframes spin3{from{transform:rotateX(55deg) rotateY(35deg) rotateZ(0)}to{transform:rotateX(55deg) rotateY(35deg) rotateZ(360deg)}}
+.mono{position:absolute;left:0;right:0;top:45%;transform:translateY(-50%);text-align:center;font:500 68px "Cormorant Garamond",serif;letter-spacing:2px;background:linear-gradient(110deg,#8d6c2c 20%,#fff3cf 45%,#c9a45c 60%,#8d6c2c 85%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(201,164,92,.55));animation:sheen 5s linear infinite}
+.mono em{font-size:.75em;margin:0 2px}
+@keyframes sheen{from{background-position:120% 0}to{background-position:-130% 0}}
+.sub{position:absolute;left:0;right:0;bottom:9%;text-align:center;font-size:10px;letter-spacing:5px;text-transform:uppercase;color:#d9bd7c}
+.dust{position:absolute;inset:0;background-image:radial-gradient(2px 2px at 20% 30%,#f0dca4,transparent),radial-gradient(1.5px 1.5px at 75% 22%,#f0dca4,transparent),radial-gradient(2px 2px at 82% 68%,#c9a45c,transparent),radial-gradient(1.5px 1.5px at 30% 78%,#f0dca4,transparent),radial-gradient(1px 1px at 55% 12%,#fff,transparent);animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:translateY(-8px)}}
+.arch img{z-index:1}
+
+/* LUX */
+/* buttons */
+.btn,.filters button,.wa{position:relative;overflow:hidden;isolation:isolate}
+.btn{padding:17px 34px;background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(201,164,92,.08));box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 8px 22px rgba(11,9,8,.18);backdrop-filter:blur(8px)}
+.btn.fill,.btn.dark{border:1px solid rgba(255,240,195,.8)}
+.btn.fill{background:linear-gradient(110deg,#a9843f,#f7e6b0 35%,#c9a45c 65%,#f0dca4);background-size:250%;animation:flow 6s ease-in-out infinite}
+.btn.dark{background:linear-gradient(135deg,#2b2115,#0b0908 60%);color:var(--gold2);border-color:var(--gold)}
+.btn::after,.wa::after{content:'';position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:sweep 3.6s ease-in-out infinite;pointer-events:none}
+.btn:active,.filters button:active{transform:scale(.95)}
+.btn:disabled{opacity:.7;cursor:wait}
+@keyframes flow{50%{background-position:100%}}
+@keyframes sweep{0%,55%{left:-60%}100%{left:140%}}
+.filters button{transition:.35s;box-shadow:0 4px 14px rgba(201,164,92,.18)}
+.filters button.on{background:linear-gradient(135deg,#2b2115,#0b0908);box-shadow:0 0 18px rgba(201,164,92,.55)}
+.wa{position:fixed;background:linear-gradient(135deg,#3ee07c,#1faf55)}
+
+/* order page */
+body.shop{background:radial-gradient(circle at 20% 0,#33260f,#0b0908 55%) fixed #0b0908}
+.shop .head h2{color:var(--ivory)}
+.shop .box{position:relative;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(240,220,164,.35);backdrop-filter:blur(18px);color:var(--ivory);box-shadow:0 30px 70px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.15);animation:enter .9s ease both}
+.shop form.box{animation-delay:.15s}
+@keyframes enter{from{opacity:0;transform:translateY(34px)}}
+.shop .info h3{color:var(--ivory)}
+.shop .price{color:var(--gold2)}
+.shop label{color:var(--gold2);letter-spacing:.5px}
+.shop input,.shop select,.shop textarea{background:rgba(0,0,0,.35);border-color:rgba(201,164,92,.35);color:var(--ivory);transition:.3s}
+.shop select option{background:#15110b;color:var(--ivory)}
+.shop input:focus,.shop select:focus,.shop textarea:focus{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(201,164,92,.25),0 0 22px rgba(201,164,92,.3)}
+.shop .pay{background:rgba(201,164,92,.14);border:1px solid rgba(201,164,92,.4)}
+.shop .pic{background:radial-gradient(circle,#3a2a12,#0b0908 70%)}
+.shop .pic::before{content:"A&L";position:absolute;inset:0;display:grid;place-items:center;font:italic 500 64px 'Cormorant Garamond',serif;color:var(--gold)}
+.shop .pic img{z-index:1}
